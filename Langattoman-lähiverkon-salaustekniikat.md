@@ -8,5 +8,7 @@
 
 -Jos sallii oman WLAN-yhteyden käytön muille, on huomioitava, että verkossa tapahtuvaa törttöilyä lähdetään aina ensin tutkimaan verkon omistajan kautta.
 
-Lähteenä:
+Lähteet:
 https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/file/Langattomasti_mutta_turvallisesti._Langattomien_lahiverkkojen_tietoturvallisuudesta.pdf
+
+https://www.kaisanet.fi/mika-on-wpa3-suojaus-langattomassa-verkossa/
