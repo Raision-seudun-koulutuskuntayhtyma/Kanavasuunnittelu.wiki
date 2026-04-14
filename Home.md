@@ -9,7 +9,7 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 
 Mikä on langattomien (2,4 GHz) verkkojen ns. hunajakennomalli? (Jasper, Miro)
 
-Mitkä ovat langattomien lähiverkkojen yleisimmät salaustekniikat (Jani, Samuel)?
+Mitkä ovat langattomien lähiverkkojen yleisimmät salaustekniikat? (Jani, Samuel)
 
 Mikä on Matter-standardi? (Eetu, Fanny, Heikki)
 
