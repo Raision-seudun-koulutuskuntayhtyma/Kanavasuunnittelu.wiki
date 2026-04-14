@@ -1,9 +1,11 @@
 5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla
 
 ## Sallitut kanavat EU
-Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön.
+Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön, säteilyteho alle 200 mW EIRP. Rajoituksia tieliikenteen ajoneuvojen ja junien sisätiloihin asennettujen laitteiden enimmäistehossa.
 
-Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä
+Kanavat 52, 56, 60, 64 (5250–5330 MHz): vain sisäkäyttöön, mukaanlukien junien sisätilat, säteilyteho alle 200 mW EIRP.
+
+Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä, säteilyteho alle 1 W EIRP.
 
 Tarkempi tieto löytyy lähteistä
 
