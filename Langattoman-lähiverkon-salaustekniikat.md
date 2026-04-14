@@ -6,7 +6,7 @@
 
 -Reitittimen kirjautumistunnukset pitää vaihtaa käyttöönotossa, sillä tehdasasetuksilla laitteeseen voidaan todella helposti kirjautua ja tehdä muutoksia.
 
--Jos sallii oman WLAN-yhteyden käytön muille, on huomioitava, että verkossa törttöilyä lähdetään aina ensin tutkimaan verkon omistajan kautta.
+-Jos sallii oman WLAN-yhteyden käytön muille, on huomioitava, että verkossa tapahtuvaa törttöilyä lähdetään aina ensin tutkimaan verkon omistajan kautta.
 
 Lähteenä:
 https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/file/Langattomasti_mutta_turvallisesti._Langattomien_lahiverkkojen_tietoturvallisuudesta.pdf
