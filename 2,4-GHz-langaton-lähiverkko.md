@@ -22,6 +22,26 @@ Keskeiset ISM-taajuudet ja käyttökohteet:
 
 5 GHz (5725–5875 MHz): Laajakaistaiset tiedonsiirtojärjestelmät, Wi-Fi
 
+Huomioitavaa ISM-kaistasta:
+
+    Ei lupaa: Käyttö on sallittua ilman henkilökohtaista radiolupaa.
+    Häiriöt: Koska kaista on vapaa, siellä voi esiintyä häiriöitä useiden laitteiden toimiessa samalla alueella.
+    Tehorajoitukset: Laitteiden lähetysteho on rajoitettu (esim. 2,4 GHz laitteilla yleensä enintään 100mW)
+
 # Tukiasema (Access point)
 
 Tukiasema vastaanottaa tietoja langallisella Ethernetillä ja muuntaa ne 2,4 tai 5 GHz:n langattomaksi signaaliksi (https://kb.netgear.com/fi/235/Mik%C3%A4-langaton-tukiasema-on)
+
+# SSID
+
+
+SSID (Service Set Identifier) on langattoman lähiverkon (WLAN/Wi-Fi) yksilöllinen nimi.
+
+Oletus-SSID: Reitittimissä on valmiiksi asetettu nimi (esim. "TP-Link_015040"), joka on suositeltavaa vaihtaa tietoturvan parantamiseksi.
+
+Sijainti: Löydät verkon nimen ja salasanan yleensä reitittimen pohjassa olevasta tarrasta
+
+Piilotettu verkko: SSID voidaan myös piilottaa, jolloin se ei näy automaattisesti verkkolistauksissa.
+
+Löydät verkon nimen ja salasanan yleensä reitittimen pohjassa olevasta tarrasta
+
