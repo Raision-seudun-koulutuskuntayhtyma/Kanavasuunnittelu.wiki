@@ -13,7 +13,7 @@ Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä
 
 Osa kanavista on päällekkäisiä mm. säätutkien käyttämien taajuusalueiden kanssa (5500&ndash;5650 MHz; kanavat 118&ndash;128). Wikikirjaston radiotaajuuskirjassa on listattu, millä taajuuksilla Suomessa on säätutkia. Näillä kanavilla (potentiaalisesti) lähettäessä tukiasema kuuntelee ensin liikennettä 10 minuutin ajan, eikä ota niitä käyttöön, jos havaitsee säätutkan signaalin.
 
-Tarkempi tieto löytyy lähteistä
+(Lisää tieto löytyy lähteistä)
 
 ## Radiotaajuusmääräys
 
