@@ -15,6 +15,76 @@ Osa kanavista on päällekkäisiä mm. säätutkien käyttämien taajuusalueiden
 
 (Lisää tieto löytyy lähteistä)
 
+## Kanavataulukko
+
+<table>
+  <tr align=center>
+    <th scope=row>Taajuus MHz</th>
+    <td>5170&#8203;&ndash;5190&#8203;</td><td>5190&#8203;&ndash;5210&#8203;</td>
+    <td>5210&#8203;&ndash;5230&#8203;</td><td>5230&#8203;&ndash;5250&#8203;</td>
+    <td>5250&#8203;&ndash;5270&#8203;</td><td>5270&#8203;&ndash;5290&#8203;</td>
+    <td>5290&#8203;&ndash;5310&#8203;</td><td>5310&#8203;&ndash;5330&#8203;</td>
+    <td>&hellip;
+    <td>5490&#8203;&ndash;5510&#8203;</td><td>5510&#8203;&ndash;5530&#8203;</td>
+    <td>5530&#8203;&ndash;5550&#8203;</td><td>5550&#8203;&ndash;5570&#8203;</td>
+    <td>5570&#8203;&ndash;5590&#8203;</td><td>5590&#8203;&ndash;5610&#8203;</td>
+    <td>5610&#8203;&ndash;5630&#8203;</td><td>5630&#8203;&ndash;5650&#8203;</td>
+    <td>5650&#8203;&ndash;5670&#8203;</td><td>5670&#8203;&ndash;5690&#8203;</td>
+    <td>5690&#8203;&ndash;5710&#8203;</td>
+    <td>&hellip;
+    <td>5735&#8203;&ndash;5755&#8203;</td><td>5755&#8203;&ndash;5775&#8203;</td>
+    <td>5775&#8203;&ndash;5795&#8203;</td><td>5795&#8203;&ndash;5815&#8203;</td>
+  </tr>
+  <tr align=center>
+    <th scope=row>20&nbsp;MHz</th> 
+    <td>36</td><td>40</td><td>44</td><td>48</td><td>52</td><td>56</td><td>60</td><td>64</td> 
+    <td>&hellip;</td> 
+    <td>100</td><td>104</td><td>108</td><td>112</td><td>116</td><td>120</td><td>124</td><td>128</td><td>132</td><td>136</td><td>140</td> 
+    <td>&hellip;</td> 
+    <td>149</td><td>153</td><td>157</td><td>161</td>
+  </tr>
+  <tr align=center>
+    <th scope=row>40&nbsp;MHz</th>
+    <td colspan=2>38</td><td colspan=2>46</td><td colspan=2>54</td><td colspan=2>62</td> 
+    <td>&hellip;</td>
+    <td colspan=2>102</td><td colspan=2>110</td><td colspan=2>118</td><td colspan=2>126</td><td colspan=2>134</td>    <td colspan=2>&hellip;</td> 
+    <td colspan=2>151</td><td colspan=2>159</td>
+  </tr>
+  <tr align=center>
+    <th scope=row>80&nbsp;MHz</th>
+    <td colspan=4>42</td><td colspan=4>58</td>
+    <td>&hellip;</td>
+    <td colspan=4>106</td><td colspan=4>122</td>
+    <td colspan=4>&hellip;</td>
+    <td colspan=4>155</td>
+  </tr>
+  <tr align=center>
+    <th scope=row>120&nbsp;MHz</th>
+    <td colspan=8>50</td>
+    <td display=none>&hellip;</td>
+    <td colspan=8>114</td>
+  </tr>
+  <tr align=center>
+    <th scope=row>Teho</th>
+    <td colspan=8>&le;200 mW EIRP</td>
+    <td>&hellip;</td>
+    <td colspan=11>&le;1 W EIRP</td>
+    <td>&hellip;</td>
+    <td colspan=4>&le;25 mW EIRP</td>
+  </tr>
+  <tr align=center>
+    <th rowspan=2 scope=row>Huomioita</th>
+    <td colspan=14></td>
+    <td colspan=3><i>Säätutkat (5590&zwj;–&zwj;5650&nbsp;MHz)</i></td>
+    <td colspan=4></td>
+    <td colspan=3><i>Kiinteät laajakaistaiset datasiirtolaitteet (5725&zwj;–&zwj;5795&nbsp;MHz)</i></td>
+  </tr>
+  <tr align=center>
+    <td colspan=9></td>
+    <td colspan=8><i>Säätutkat (5500&zwj;–&zwj;5650&nbsp;MHz, radiotaajausmääräyksen varaus?)</i></td>
+  </tr>
+</table>
+
 ## Radiotaajuusmääräys
 
 Traficomin radiotaajuusmääräyksessä 5 GHz langattomien verkkojen taajuuksista kerrotaan seuraavaa (relevantit taajuusalueet korostettu keltaisella, sivut 138&ndash;140):
