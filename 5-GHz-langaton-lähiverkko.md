@@ -1,4 +1,5 @@
-5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla
+5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla.
+2.4 GHz ja 5 GHz taajuudet eroavat toisistaan nopeudessa ja kantamassa: 2.4 GHz kantaa pidemmälle mutta on hitaampi, kun taas 5 GHz tarjoaa nopeamman yhteyden lyhyemmällä kantamalla.
 
 ## Sallitut kanavat EU
 
