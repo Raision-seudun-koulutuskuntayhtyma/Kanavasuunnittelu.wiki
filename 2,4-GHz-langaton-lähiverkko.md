@@ -42,6 +42,3 @@ Oletus-SSID: Reitittimissä on valmiiksi asetettu nimi (esim. "TP-Link_015040"),
 Sijainti: Löydät verkon nimen ja salasanan yleensä reitittimen pohjassa olevasta tarrasta
 
 Piilotettu verkko: SSID voidaan myös piilottaa, jolloin se ei näy automaattisesti verkkolistauksissa.
-
-Löydät verkon nimen ja salasanan yleensä reitittimen pohjassa olevasta tarrasta
-
