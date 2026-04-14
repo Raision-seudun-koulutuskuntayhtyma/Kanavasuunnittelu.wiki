@@ -2,7 +2,7 @@
 
 ## Sallitut kanavat EU
 
-5 GHz langattomissa lähiverkoissa kanavaleveys on määritelty 5 MHz levyiseksi, mutta käytännön kanavaleveys on aina vähintään 20 MHz. Tästä syystä alla listatut kanavanumerot ovat kaikki neljän numeron päässä toisistaan.
+5 GHz langattomissa lähiverkoissa kanavaleveys on määritelty 5 MHz levyiseksi, mutta käytännön kanavaleveys on aina vähintään 20 MHz. Tästä syystä alla listatut kanavanumerot ovat kaikki neljän numeron päässä toisistaan. Kanavat voivat olla tarvittaessa myös 40, 80 tai 120 MHz levyisiä, jolloin tietysti käytettävissä olevien kokonaiskanavien määrä on pienempi.
 
 Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön, säteilyteho alle 200 mW EIRP. Rajoituksia tieliikenteen ajoneuvojen ja junien sisätiloihin asennettujen laitteiden enimmäistehossa.
 
