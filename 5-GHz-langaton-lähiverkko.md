@@ -5,11 +5,11 @@
 
 5 GHz langattomissa lähiverkoissa kanavaleveys on määritelty 5 MHz levyiseksi, mutta käytännön kanavaleveys on aina vähintään 20 MHz. Tästä syystä alla listatut kanavanumerot ovat kaikki neljän numeron päässä toisistaan. Kanavat voivat olla tarvittaessa myös 40, 80 tai 120 MHz levyisiä, jolloin tietysti käytettävissä olevien kokonaiskanavien määrä on pienempi.
 
-Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön, säteilyteho alle 200 mW EIRP. Rajoituksia tieliikenteen ajoneuvojen ja junien sisätiloihin asennettujen laitteiden enimmäistehossa.
+**Kanavat 36, 40, 44, 48 (5150–5250 MHz)**: vain sisäkäyttöön, säteilyteho alle 200 mW EIRP. Rajoituksia tieliikenteen ajoneuvojen ja junien sisätiloihin asennettujen laitteiden enimmäistehossa.
 
-Kanavat 52, 56, 60, 64 (5250–5330 MHz): vain sisäkäyttöön, mukaanlukien junien sisätilat, säteilyteho alle 200 mW EIRP. Vaatii DFS:n (Dynamic Frequency Selection) ja TPC:n (Transmit Power Control).
+**Kanavat 52, 56, 60, 64 (5250–5330 MHz)**: vain sisäkäyttöön, mukaanlukien junien sisätilat, säteilyteho alle 200 mW EIRP. Vaatii DFS:n (Dynamic Frequency Selection) ja TPC:n (Transmit Power Control).
 
-Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä, säteilyteho alle 1 W EIRP. Vaatii DFS:n ja TPC:n.
+**Kanavat 100–140 (5470–5725 MHz)**: Sallittu sekä sisä- että ulkokäytössä, säteilyteho alle 1 W EIRP. Vaatii DFS:n ja TPC:n.
 
 Osa kanavista on päällekkäisiä mm. säätutkien käyttämien taajuusalueiden kanssa (5500&ndash;5650 MHz; kanavat 118&ndash;128). Wikikirjaston radiotaajuuskirjassa on listattu, millä taajuuksilla Suomessa on säätutkia. Näillä kanavilla (potentiaalisesti) lähettäessä tukiasema kuuntelee ensin liikennettä 10 minuutin ajan, eikä ota niitä käyttöön, jos havaitsee säätutkan signaalin.
 
