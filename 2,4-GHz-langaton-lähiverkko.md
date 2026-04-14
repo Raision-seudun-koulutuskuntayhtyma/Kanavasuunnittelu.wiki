@@ -24,3 +24,4 @@ Keskeiset ISM-taajuudet ja käyttökohteet:
 
 # Tukiasema (Access point)
 
+Tukiasema vastaanottaa tietoja langallisella Ethernetillä ja muuntaa ne 2,4 tai 5 GHz:n langattomaksi signaaliksi (https://kb.netgear.com/fi/235/Mik%C3%A4-langaton-tukiasema-on)
