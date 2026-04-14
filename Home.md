@@ -7,6 +7,10 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 3. Zigbee-verkot: taajuudet / kanavat (Eetu, Fanny, Heikki)
 4. Thread-verkot: taajuudet / kanavat (Eetu, Fanny, Heikki)
 
+<img alt="IMG_0527" src="https://github.com/user-attachments/assets/96886ddb-f3a8-4cd3-b612-9ca0c5b0acef" />
+
+_Langattomia Zigbee- ja Thread-laitteita älypuhelinsovelluksen näyttämänä_
+
 Mikä on langattomien (2,4 GHz) verkkojen ns. hunajakennomalli? (Jasper, Miro)
 
 Mitkä ovat langattomien lähiverkkojen yleisimmät salaustekniikat? (Jani, Samuel)
