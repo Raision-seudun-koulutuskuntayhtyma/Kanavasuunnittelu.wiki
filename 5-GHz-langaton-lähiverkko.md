@@ -2,6 +2,10 @@
 
 EU-alueella 5 GHz langattomissa lähiverkoissa (Wi-Fi) on käytössä kanavat 36–140 (taajuusalue 5150–5725 MHz). Kanavat on jaettu alimpiin (36-64) ja ylempiin (100-140) kanaviin, joilla on erilaisia tehorajoituksia ja sisä-/ulkokäyttövaatimuksia.
 
+Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön.
+
+Kanavat 100–140 (5470–5725 MHz): Vaatii DFS- ja TPC-toiminnot. Sallittu sekä sisä- että ulkokäytössä
+
 Tarkempi tieto löytyy lähteistä
 
 ## Lähteitä
