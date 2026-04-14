@@ -7,7 +7,8 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 3. Zigbee-verkot: taajuudet / kanavat (Eetu, Fanny, Heikki)
 4. Thread-verkot: taajuudet / kanavat (Eetu, Fanny, Heikki)
 
-<img alt="IMG_0527" src="https://github.com/user-attachments/assets/96886ddb-f3a8-4cd3-b612-9ca0c5b0acef" />
+
+<img width="292" height="633" alt="IMG_0527" src="https://github.com/user-attachments/assets/7b41d67b-231e-484e-9fe3-aa00c64b5cf1" />
 
 _Langattomia Zigbee- ja Thread-laitteita älypuhelinsovelluksen näyttämänä_
 
