@@ -4,7 +4,7 @@ WLAN-salaus turvaa langattomia verkkoja. Tällä hetkellä tehokkain menetelmä 
 
 https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/file/Langattomasti_mutta_turvallisesti._Langattomien_lahiverkkojen_tietoturvallisuudesta.pdf
 
--Koska WLANissa signaali on kaikkien kuuluvuusalueen laitteiden saatavilla, on viestit salattava. Vanhin menetelmä - WEP on jo murrettu. Verkko voidaan piilottaa, jolloin reititin ei tarjoa automaattisesti verkkoa kaikille laitteille, vaan liittyäkseen verkkoon, pitää tietää sen nimi. Kotona ja töissä on hyvä käyttää liikenteen salauspalvelua, VPN:ää.
+-Koska WLANissa signaali on kaikkien kuuluvuusalueen laitteiden saatavilla, on viestit salattava. Vanhin menetelmä - WEP on jo murrettu. Verkko voidaan piilottaa, jolloin reititin ei tarjoa automaattisesti verkkoa kaikille laitteille, vaan liittyäkseen verkkoon, pitää tietää sen nimi. Kotona ja töissä voi käyttää liikenteen salauspalvelua, VPN:ää.
 
 Reitittimen kirjautumistunnukset pitää vaihtaa, sillä tehdasasetuksilla laitteeseen voidaan todella helposti kirjautua ja tehdä muutoksia.
 
