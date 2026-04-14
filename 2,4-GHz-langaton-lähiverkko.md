@@ -4,9 +4,9 @@ Taajuudet ja kanavat EU:ssa
 
 Alue: 2.400 GHz:sta 2.4835 GHz:iin.
 Sallitut kanavat: 1–13 (kanavat 12 ja 13 ovat laillisia).
+
 Kanavan leveys: Tyypillisesti 20 MHz tai 40 MHz (20 MHz on suositeltu, jotta vältettäisiin häiriöitä).
-Ei-päällekkäiset kanavat: Häiriöiden minimoimiseksi, paras tapa on käyttää kanavoita 1, 6, ja 11, mutta myös 1, 5, 9 ja 13 on myös mahdollinen joissain tapauksissa.
-Kanava 13 on yleisimmin käytössä EU:n alueella.
+Ei-päällekkäiset kanavat: Häiriöiden minimoimiseksi, paras tapa on käyttää kanavoita 1, 6, ja 11, mutta myös 1, 5, 9 ja 13 on myös mahdollinen joissain tapauksissa. Kanava 13 on yleisimmin käytössä EU:n alueella.
 
 # ISM-kaista
 
