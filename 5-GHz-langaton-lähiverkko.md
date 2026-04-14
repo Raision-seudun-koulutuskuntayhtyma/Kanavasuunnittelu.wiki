@@ -10,6 +10,8 @@ Kanavat 52, 56, 60, 64 (5250–5330 MHz): vain sisäkäyttöön, mukaanlukien ju
 
 Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä, säteilyteho alle 1 W EIRP.
 
+Osa kanavista on päällekkäisiä mm. säätutkien käyttämien taajuusalueiden kanssa (5500&ndash;5650 MHz; kanavat 118&ndash;128). Wikikirjaston radiotaajuuskirjassa on listattu, millä taajuuksilla Suomessa on säätutkia. Näillä kanavilla (potentiaalisesti) lähettäessä tukiasema kuuntelee ensin liikennettä 10 minuutin ajan, eikä ota niitä käyttöön, jos havaitsee säätutkan signaalin.
+
 Tarkempi tieto löytyy lähteistä
 
 ## Radiotaajuusmääräys
@@ -26,4 +28,5 @@ Traficomin radiotaajuusmääräyksessä 5 GHz langattomien verkkojen taajuuksist
 * [List of WLAN channels § 5_GHz_(802.11a/h/n/ac/ax/be)](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_(802.11a/h/n/ac/ax/be)). _Wikipedia_
 * [Määräys 15 luvasta vapaiden radiolähettimien yhteistaajuuksista ja käytöstä](https://www.traficom.fi/fi/saadokset/maarays-15-luvasta-vapaiden-radiolahettimien-yhteistaajuuksista-ja-kaytosta). _Traficom_
 * [Radiotaajuusmääräys 4](https://www.traficom.fi/fi/saadokset/radiotaajuusmaarays-4). _Traficom_
-* https://metis.fi/fi/2018/01/5ghz-kanavat/
+* [Radiotaajuuskirja: langaton lähiverkko](https://fi.wikibooks.org/wiki/Radiotaajuuskirja/langaton_l%C3%A4hiverkko). _Wikikirjasto_
+* [WLAN 5GHz taajuusalue ja leveät kanavat](https://metis.fi/fi/2018/01/5ghz-kanavat/). _Metis Oy_
