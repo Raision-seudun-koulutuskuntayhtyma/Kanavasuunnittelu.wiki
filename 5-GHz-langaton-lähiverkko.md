@@ -7,6 +7,14 @@ Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä
 
 Tarkempi tieto löytyy lähteistä
 
+## Radiotaajuusmääräys
+
+Traficomin radiotaajuusmääräyksessä 5 GHz langattomien verkkojen taajuuksista kerrotaan seuraavaa (relevantit taajuusalueet korostettu keltaisella, sivut 138&ndash;140):
+
+![s. 138](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/radiotaajuusmaarays-5ghz-1.png)
+![s. 139](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/radiotaajuusmaarays-5ghz-2.png)
+![s. 140](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/radiotaajuusmaarays-5ghz-3.png)
+
 ## Lähteitä
 
 * [List of WLAN channels § 5_GHz_(802.11a/h/n/ac/ax/be)](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_(802.11a/h/n/ac/ax/be)). _Wikipedia_
