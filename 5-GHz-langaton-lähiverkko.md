@@ -1,0 +1,1 @@
+5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla
