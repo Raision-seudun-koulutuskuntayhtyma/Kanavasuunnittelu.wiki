@@ -1,6 +1,8 @@
 ## WLAN-salaus
 
-WLAN-salaus turvaa langattomia verkkoja. Tällä hetkellä tehokkain menetelmä on WPA3(Wi-fi protected access 3). https://www.kaisanet.fi/mika-on-wpa3-suojaus-langattomassa-verkossa/ - "Käytännössä WPA3 salaa kaiken tiedon, joka kulkee reitittimesi ja laitteidesi välillä."
+WLAN-salaus turvaa langattomia verkkoja. Tällä hetkellä tehokkain menetelmä on WPA3(Wi-fi protected access 3).
+
+https://www.kaisanet.fi/mika-on-wpa3-suojaus-langattomassa-verkossa/ - "Käytännössä WPA3 salaa kaiken tiedon, joka kulkee reitittimesi ja laitteidesi välillä."
 
 "WPA3 tuo mukanaan useita tärkeitä parannuksia arkikäyttöön. Se suojaa automaattisesti myös silloin, kun käytät heikompaa salasanaa, vaikka vahva salasana on silti suositeltava."
 
