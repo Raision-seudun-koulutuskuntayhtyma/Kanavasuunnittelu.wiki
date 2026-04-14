@@ -1,6 +1,6 @@
 5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla
 
-### Sallitut kanavat EU
+## Sallitut kanavat EU
 Kanavat 36, 40, 44, 48 (5150–5250 MHz): vain sisäkäyttöön.
 
 Kanavat 100–140 (5470–5725 MHz): Sallittu sekä sisä- että ulkokäytössä
