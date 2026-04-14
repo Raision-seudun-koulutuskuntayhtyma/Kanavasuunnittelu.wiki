@@ -18,7 +18,7 @@ Keskeiset ISM-taajuudet ja käyttökohteet:
 
 863–870 MHz: Euroopassa yleinen taajuusalue, jota käyttävät mm. langattomat mikrofonit, [Intersonic](https://www.intersonic.fi/slx-d-kasvaa-luokkaansa-suuremmaksi/) hälyttimet ja etäluettavat mittarit.
 
-433 MHz (433,05–434,79 MHz): Lyhyen kantaman laitteet, kuten autojen avaimet, [Reddit](https://www.reddit.com/r/amateurradio/comments/g6c09s/ism_band_usage/?tl=fi) ovikellot ja autotallin ovenavaajat.
+433 MHz (433,05–434,79 MHz): Lyhyen kantaman laitteet, kuten autojen avaimet, ovikellot ja autotallin ovenavaajat.
 
 5 GHz (5725–5875 MHz): Laajakaistaiset tiedonsiirtojärjestelmät, Wi-Fi
 
