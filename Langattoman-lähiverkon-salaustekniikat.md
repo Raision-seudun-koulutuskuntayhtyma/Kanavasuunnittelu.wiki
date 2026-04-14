@@ -1,6 +1,6 @@
 ## WLAN-salaus
 
-WLAN-salaus turvaa langattomia verkkoja. Tällä hetkellä tehokkain menetelmä on WPA3(Wi-fi protected access 3).
+WLAN-salaus turvaa langattomia verkkoja. Tällä hetkellä tehokkain menetelmä on WPA3(Wi-fi protected access 3). Vanhempia menetelmiä ovat uusimmasta vanhimpaan WPA2, WPA, sekä WPE(Wired Equivalent Privacy). Näistä WPA2 on yleisin ja suositeltu standardi, joka on erittäin turvallinen yhdistettynä hyvään salasanaan.
 
 https://www.kaisanet.fi/mika-on-wpa3-suojaus-langattomassa-verkossa/ - "Käytännössä WPA3 salaa kaiken tiedon, joka kulkee reitittimesi ja laitteidesi välillä."
 
