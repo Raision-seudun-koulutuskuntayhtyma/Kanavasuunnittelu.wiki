@@ -14,7 +14,7 @@ ISM-kaista (Industrial, Scientific, and Medical) on radiotaajuusalue, joka on va
 
 Keskeiset ISM-taajuudet ja käyttökohteet:
 
-2,4 GHz (2400–2483,5 MHz): Maailmanlaajuisesti käytetty mm. Wi-Fi:ssä, Bluetoothissa, mikroaaltouuneissa ja langattomissa [JBL](https://fi.jbl.com/on/   demandware.static/-/Sites-masterCatalog_Harman/default/dw47ed8707/pdfs/JBL%20BAR_1000_Specsheet_FI.pdf) kuulokkeissa.
+2,4 GHz (2400–2483,5 MHz): Maailmanlaajuisesti käytetty mm. Wi-Fi:ssä, Bluetoothissa, mikroaaltouuneissa ja langattomissa JBL-kuulokkeissa.
 
 863–870 MHz: Euroopassa yleinen taajuusalue, jota käyttävät mm. langattomat mikrofonit, [Intersonic](https://www.intersonic.fi/slx-d-kasvaa-luokkaansa-suuremmaksi/) hälyttimet ja etäluettavat mittarit.
 
