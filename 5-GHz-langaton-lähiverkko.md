@@ -1,6 +1,6 @@
 5 GHz langaton lähiverkko toimii n. 5 GHz taajuuksilla
 
-EU-alueella 5 GHz langattomissa lähiverkoissa (Wi-Fi) on käytössä kanavat 36–140 (taajuusalue 5150–5725 MHz). Kanavat on jaettu alimpiin (36-64) ja ylempiin (100-140) kanaviin, joilla on erilaisia tehorajoituksia ja sisä-/ulkokäyttövaatimuksia. Yhdysvalloissa yleiset kanavat 149–165 eivät ole sallittuja tavallisessa EU-Wi-Fi-käytössä.
+EU-alueella 5 GHz langattomissa lähiverkoissa (Wi-Fi) on käytössä kanavat 36–140 (taajuusalue 5150–5725 MHz). Kanavat on jaettu alimpiin (36-64) ja ylempiin (100-140) kanaviin, joilla on erilaisia tehorajoituksia ja sisä-/ulkokäyttövaatimuksia. Yhdysvalloissa yleiset kanavat 149–165 (5725–5850 MHz) eivät ole sallittuja tavallisessa EU-Wi-Fi-käytössä.
 
 ## Lähteitä
 
