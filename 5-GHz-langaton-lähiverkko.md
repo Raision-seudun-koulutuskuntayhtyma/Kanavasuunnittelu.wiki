@@ -2,6 +2,8 @@
 
 EU-alueella 5 GHz langattomissa lähiverkoissa (Wi-Fi) on käytössä kanavat 36–140 (taajuusalue 5150–5725 MHz). Kanavat on jaettu alimpiin (36-64) ja ylempiin (100-140) kanaviin, joilla on erilaisia tehorajoituksia ja sisä-/ulkokäyttövaatimuksia.
 
+Tarkempi tieto löytyy lähteistä
+
 ## Lähteitä
 
 * [List of WLAN channels § 5_GHz_(802.11a/h/n/ac/ax/be)](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_(802.11a/h/n/ac/ax/be)). _Wikipedia_
