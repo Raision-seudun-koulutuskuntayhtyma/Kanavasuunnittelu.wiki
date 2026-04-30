@@ -13,3 +13,7 @@ _Ristikytkentätelineiden sijainnit_
 _Laboratorioverkon uudet tukiasemat alennetulla lähetysteholla_
 
 Rasekoverkon tukiasemien lähetystehoja voisi myös laskea tiloissa 206 ja 222 häiriöiden välttämiseksi. Tilojen 203 ja 214 lähetystehoja ei ole tarkoituksenmukaista pienentää, jolloin ne palvelevat kokous- ja HOKS-tilojen käyttäjiä. 
+
+![Muutosten jälkeen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/Tehomuutokset.png)
+
+_Tilanne tehomuutosten jälkeen_
