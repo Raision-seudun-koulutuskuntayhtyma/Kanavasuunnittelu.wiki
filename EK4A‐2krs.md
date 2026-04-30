@@ -1,6 +1,6 @@
 # Tieto- ja viestintätekniikan kerroksen tukiasemat
 
-Tieto- ja viestintätekniikan tiloissa on Rasekon tietoteknisten palveluiden ylläpitämänä tukiasemia, jotka käyttävät sekä 2,4 GHz että 5 GHz-verkkoja. Lisäksi tiloissa on satunnaisesti opiskelijoiden eri projekteihin rakentamia tilapäisiä langattomia verkkoja. Seuraavassa piirustuksessa on pysyvästi käytössä olevat tukiasemat sekä niiden käyttämät kanavat
+Tieto- ja viestintätekniikan tiloissa on Rasekon tietoteknisten palveluiden ylläpitämänä tukiasemia, jotka käyttävät sekä 2,4 GHz että 5 GHz-verkkoja. Lisäksi tiloissa on satunnaisesti opiskelijoiden eri projekteihin rakentamia tilapäisiä langattomia verkkoja. Niitä käytettäessä on vältettävä 40 MHz kanavaleveyden käyttämistä interferenssin minimoimiseksi. Seuraavassa piirustuksessa on pysyvästi käytössä olevat tukiasemat sekä niiden käyttämät kanavat:
 
 <img alt="WiFiEK4A2krs" src="https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/WiFiEK4A2krs.png" />
 
