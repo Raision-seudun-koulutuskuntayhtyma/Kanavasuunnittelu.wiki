@@ -24,7 +24,7 @@ Raseko-verkon tukiasemien lähetystehoja voisi myös laskea tiloissa 206 ja 222 
 
 _Tilanne tehomuutosten jälkeen_
 
-Lähtötilanne lähetystehojen asettamiseksi ilmenee seuraavasta kuvasta. Todelliset tehon tarpeet selviävät vasta paikalla tehtyjen mittausten perusteella.
+Lähtötilanne lähetystehojen asettamiseksi ilmenee seuraavasta kuvasta. Todelliset tehon tarpeet selviävät vasta paikalla tehtyjen mittausten perusteella. Luokan 219 laboratorioverkon tukiasema voisi todennäköiseti käyttää täyttä lähetystehoa.
 
 ![Alustava suunnitelma lähetystehoiksi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/TehosuunnitelmaEK4A2krs.png)
 
