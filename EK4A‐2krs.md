@@ -23,3 +23,9 @@ Raseko-verkon tukiasemien lähetystehoja voisi myös laskea tiloissa 206 ja 222 
 ![Muutosten jälkeen](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/Tehomuutokset.png)
 
 _Tilanne tehomuutosten jälkeen_
+
+Lähtötilanne lähetystehojen asettamiseksi ilmenee seuraavasta kuvasta. Todelliset tehon tarpeet selviävät vasta paikalla tehtyjen mittausten perusteella.
+
+![Alustava suunnitelma lähetystehoiksi](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/TehosuunnitelmaEK4A2krs.png)
+
+_Alustavat lähetystehoasetukset_
