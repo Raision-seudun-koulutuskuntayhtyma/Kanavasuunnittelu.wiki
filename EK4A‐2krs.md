@@ -6,7 +6,7 @@ Tieto- ja viestintätekniikan tiloissa on Rasekon tietoteknisten palveluiden yll
 
 _Raseko-verkon tukiasemien sijainnit ja kanavat_
 
-Laboratorioverkkoa varten on tarkoitus muodostaa pysyvät tukiasemat, joille on määritelty oma virtuaalinen lähiverkko, josta päästää myös laboratorion lankaverkkoon. Ristiinkytkentätelineet, joihin on sijoitettu osaston kytkimet, ilmenevät seuraavast piirustuksesta.
+Laboratorioverkkoa varten on tarkoitus muodostaa pysyvät tukiasemat, joille on määritelty oma virtuaalinen lähiverkko, josta päästään myös laboratorion lankaverkkoon. Ristiinkytkentätelineet, joihin on sijoitettu osaston kytkimet, ilmenevät seuraavasta piirustuksesta.
 
 ![Ristikytkentätelineiden sijainnit](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/Ristikykenn%C3%A4tEK4A2krs.png)
 
