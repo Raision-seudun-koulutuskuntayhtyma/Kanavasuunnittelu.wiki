@@ -11,3 +11,5 @@ _Ristikytkentätelineiden sijainnit_
 ![Laboratorioverkon uudet tukiasemat](https://github.com/Raision-seudun-koulutuskuntayhtyma/Kanavasuunnittelu/blob/main/img/UudetAPTiEK4A2krs.png)
 
 _Laboratorioverkon uudet tukiasemat alennetulla lähetysteholla_
+
+Rasekoverkon tukiasemien lähetystehoja voisi myös laskea tiloissa 206 ja 222 häiriöiden välttämiseksi.
